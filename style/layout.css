@@ -6,3 +6,12 @@
     overflow: hidden;
 }
 
+.main-container {
+    padding: 5rem 8.125rem;
+    max-width: 100%;
+
+    & h1 {
+      font: var(--heading-md); 
+      color: var(--text-heading);
+    }
+}
