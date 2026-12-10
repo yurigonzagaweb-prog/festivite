@@ -1,0 +1,26 @@
+.aside-contaier {
+    overflow: hidden;
+    width: 100%;
+
+    padding: 2rem;
+
+    font: var(--h2);
+    color: var(--pink);
+    
+    & p {
+        font: ;
+    }
+
+
+}
+
+aside {
+    overflow: hidden;
+    background-image: url(../assets/Background.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+    
+}
+
