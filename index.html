@@ -52,7 +52,7 @@
                         
                         <div class="input-wrapper">
                             <label class="label-title" for="name-event">Título</label>
-                            <input type="text" id="name-event" name="name-event" placeholder="Nome do evento" required>
+                            <input type="text" id="name-event" name="name-event" placeholder="Nome do evento" minlength="5" maxlength="10" required>
                             <div class="error">
                                 <img src="assets/icon/circle-alert.svg" alt="cicle-error">
                                 <span class="text-error">Campo obrigatório</span>
@@ -61,11 +61,11 @@
                         </div>
 
                         <div class="input-collumn">
-                            <div class="input-wrapper">
+                            <div class="input-wrapper remove-calendar">
                                 <label class="label-title" for="start">Início</label>
                                 <input type="date" id="start" name="start" placeholder="DD/MM/AAAA, --:--">
                             </div>  
-                            <div class="input-wrapper">
+                            <div class="input-wrapper remove-calendar">
                                 <label class="label-title" for="end">Fim</label>
                                 <input type="date" id="end" name="end" placeholder="DD/MM/AAAA, --:--">
                             </div>
@@ -100,12 +100,17 @@
 
                         <div class="input-wrapper">
                             <label class="label-title" for="description">Descrição</label>
-                            <textarea name="description" id="description"  placeholder="Escreva sobre os detalhes do evento" required></textarea>
+                            <textarea name="description" id="description"  placeholder="Escreva sobre os detalhes do evento" minlength="20" maxlength="100" required></textarea>
                              <div class="error">
                                 <img src="assets/icon/circle-alert.svg" alt="cicle-error">
                                 <span class="text-error">Campo obrigatório</span>
                             </div>  
                         </div>    
+
+                    
+
+
+                        
 
                     </fieldset>
                 </form>

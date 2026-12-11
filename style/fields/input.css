@@ -6,7 +6,7 @@ input {
     min-width: 0;
     font: var(--body-md);
     color: var(--input-placeholder);
-    /*height: var(--input-height);*/
+    
 
     padding: .8125rem 1rem;
     border-radius: .5rem;
@@ -47,3 +47,6 @@ input:focus {
 
     
 }
+
+
+

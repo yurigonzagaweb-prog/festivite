@@ -1,9 +1,13 @@
 #app {
     display: grid;
     grid-template-columns: 32fr 68fr;
+    
     gap: 1.25rem;
 
-    height: 100vh;
+    height: auto;
+    min-height: 100vh;
+
+    overflow:visible;
     
 }
 
