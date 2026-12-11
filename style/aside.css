@@ -1,4 +1,6 @@
 .aside-contaier {
+    
+    
     overflow: hidden;
     width: 100%;
 
@@ -7,6 +9,7 @@
     h2 {
     font: var(--h2);
     color: var(--pink);
+    margin-top: 1rem;
     }
 
  p {
@@ -27,7 +30,7 @@ aside {
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
-    
+    border-radius: .75rem;
     
 }
 

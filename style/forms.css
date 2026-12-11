@@ -1,0 +1,13 @@
+@import url(fields/index.css);
+
+fieldset {
+    all: unset;
+    display: block;
+    width: 100%;
+    min-width: 0;
+}
+
+fieldset + fieldset {
+    margin-bottom: 3rem;
+}
+

@@ -24,10 +24,10 @@
     --cyan: #59FFF9;
     --navy: #6A59FF;
 
-    /*feedback*/ 
+    /*feedback-color*/ 
     --danger: #FF5959;
 
-    /*input*/
+    /*input-color*/
     --input-base: #1C1F21;
     --input-stroke: #363B40;
     --input-placeholder: #869198; 
@@ -57,9 +57,15 @@
     /*Baloo-2*/    
     --font-family-baloo: "Baloo 2", sans-serif;
     --heading-md: 700 1.75rem var(--font-family-baloo);
-    --heading-sm: 700 1.125rem var(--font-family-baloo);
+    --heading-sm: 700 1rem var(--font-family-baloo);
+
+
+    --input-height: 3rem;
 }
 
 body {
-    background-color: var(--shape-body);
+    overflow: hidden;
+    padding: 1.25rem 1.25rem;
+    background-color: var(--shape-background);
+    
 }

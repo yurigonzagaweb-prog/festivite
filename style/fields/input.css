@@ -1,0 +1,49 @@
+input {
+    all: unset;
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    font: var(--body-md);
+    color: var(--input-placeholder);
+    /*height: var(--input-height);*/
+
+    padding: .8125rem 1rem;
+    border-radius: .5rem;
+    border: 1px solid var(--input-stroke);
+    background-color: var(--input-base);
+
+    
+}
+
+input:hover  {
+    border: 1px solid var(--brand-light);
+    border-radius: .5rem;
+}
+
+input:focus {
+    border: 1px solid var(--brand-light);
+    outline: 1px solid var(--brand-light);
+
+}
+
+
+.input-wrapper {
+    display: grid;
+    width: 100%;
+    min-width: 0;
+    
+
+}
+
+.input-collumn {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+    min-width: 0;
+    gap: 1rem;
+
+    margin-top: 1rem;
+
+    
+}
