@@ -1,0 +1,30 @@
+textarea {
+    resize: none;
+    width: 100%;
+    box-sizing: border-box;
+    height: 8.5rem;
+    padding: 1rem;
+    
+    outline: none;
+    
+    font: var(--body-md);
+    color: var(--text-body);
+
+    border-radius: .5rem;
+    border: 1px solid var(--input-stroke);
+    background-color: var(--input-base);
+    
+
+    
+}
+
+textarea:hover {
+    border: 1px solid var(--brand-light);
+    border-radius: .5rem;
+}
+
+textarea:focus {
+    border: 1px solid var(--brand-light);
+    outline: 1px solid var(--brand-light);
+
+}

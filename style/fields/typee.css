@@ -20,7 +20,6 @@
 }
 
 
-
 .on-off:hover {
     outline: 2px solid var(--brand-light);
     border-radius: .5rem;
@@ -42,38 +41,48 @@
         cursor: pointer;
         background-color: transparent;
     
-}
+    }
 
-.on-off label img:nth-of-type(2) {
+
+
+/*esconde os icons blue inicialmente*/
+    .on-off label img:nth-of-type(2) {
     display: none;
 
 }
 
+/*quando está selecionado cria uma caixa ao redor*/
 #type-presential:checked + label {
     color: var(--text-heading);
     background-color: var(--shape-button);
     padding: .65625rem 1.125rem;
 }
 
+/*quando está selecionado esconde o icon default*/
 #type-presential:checked + label img:first-of-type {
     display: none;
 } 
 
+
+/*quando está selecionado aparece o icon blue*/
 #type-presential:checked + label img:nth-of-type(2) {
     display: block;
 }
 
-
+/*quando está selecionado cria uma caixa ao redor*/
 #type-online:checked + label {
     color: var(--text-heading);
     background-color: var(--shape-button);
     padding: .65625rem 1.125rem;
 }
 
+
+/*quando está selecionado esconde o icon default*/
 #type-online:checked + label img:first-of-type {
     display: none;
 } 
 
+/*quando está selecionado aparece o icon blue*/
 #type-online:checked + label img:nth-of-type(2) {
     display: block;
 }
