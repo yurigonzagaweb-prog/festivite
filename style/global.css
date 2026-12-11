@@ -69,3 +69,19 @@ body {
     background-color: var(--shape-background);
     
 }
+
+
+.error {
+    display: none;
+    align-items: center;
+    
+    gap: .5rem;
+    margin-top: .5rem;
+
+    font: 400 .75rem var(--font-family-open);
+    color: var(--danger);
+}
+
+input[required]:invalid + .error {
+    display: flex;
+}

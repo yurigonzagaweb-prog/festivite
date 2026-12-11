@@ -52,7 +52,12 @@
                         
                         <div class="input-wrapper">
                             <label class="label-title" for="name-event">Título</label>
-                            <input type="text" id="name-event" name="name-event" placeholder="Nome do evento">
+                            <input type="text" id="name-event" name="name-event" placeholder="Nome do evento" required>
+                            <div class="error">
+                                <img src="assets/icon/circle-alert.svg" alt="cicle-error">
+                                <span class="text-error">Campo obrigatório</span>
+
+                            </div>
                         </div>
 
                         <div class="input-collumn">
@@ -95,10 +100,11 @@
 
                         <div class="input-wrapper">
                             <label class="label-title" for="description">Descrição</label>
-                            <div class="textarea-wrapper">
-                                <textarea
-                                    name="description" id="description" placeholder="Escreva sobre os detalhes do evento"></textarea>
-                            </div>    
+                            <textarea name="description" id="description"  placeholder="Escreva sobre os detalhes do evento" required></textarea>
+                             <div class="error">
+                                <img src="assets/icon/circle-alert.svg" alt="cicle-error">
+                                <span class="text-error">Campo obrigatório</span>
+                            </div>  
                         </div>    
 
                     </fieldset>
