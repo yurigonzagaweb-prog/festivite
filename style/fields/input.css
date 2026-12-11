@@ -48,5 +48,38 @@ input:focus {
     
 }
 
+.remove-calendar {
 
+    & input[type="date"] {
+        position: relative;
+    }
+
+    & input[type="date"]::-webkit-calendar-picker-indicator {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        opacity: 0;
+        
+    }
+    
+   
+}
+
+
+
+.error {
+    display: none;
+    align-items: center;
+    
+    gap: .5rem;
+    margin-top: .5rem;
+
+    font: 400 .75rem var(--font-family-open);
+    color: var(--danger);
+}
+
+input[required]:invalid + .error {
+    display: flex;
+}
 
