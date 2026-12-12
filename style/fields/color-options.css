@@ -26,7 +26,8 @@
 }
 
 .color-option:hover input,
-.color-option:focus-within input {
+.color-option:focus-within input.color-option,
+.color-option input:checked {
     outline: .125rem solid var(--brand-light);
     outline-offset: .5rem;
 }
