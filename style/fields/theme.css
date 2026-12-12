@@ -1,57 +1,57 @@
 .theme-event {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: .5rem;
-    margin-inline: -.5rem;
-}
 
-.theme-option {
-    position: relative;
-}
+    gap: .5rem
 
-.theme-option input {
-    position: absolute;
-    
-    padding: 0;
-    
-    overflow: hidden;
-    clip: rect(0, 0, 0, 0);
-    
-    border: 0;
+
 }
 
 .cards {
+    
     display: block;
-    padding: .25rem;
 
     font: var(--body-sm);
-    color: var(--text-body);
+    color: var(--text-heading);
+
+    outline: 1px solid var(--input-stroke);
+    border-radius: .5rem;
+    background-color: var(--shape-button);
+
+    padding: .25rem;
+    
+    align-items: center;
+    justify-content: center;
+
     text-align: center;
 
     width: 8.375rem;
     height: 6.437rem;
-    border-radius: .5rem;
-    outline: 1px solid var(--input-stroke);
-    background-color: var(--shape-button);
-    margin-bottom: .5rem;
-    cursor: pointer;
 }
 
-.cards img {
-    display: block;
-    width: 100%;
-    height: 4rem;
-    border-radius: .25rem;
-    object-fit: cover;
+.theme-option {
+    position: relative;
+
+    & input {
+        position: absolute;
+        
+        padding: 0;
+        overflow: hidden;
+        inset: 0;
+
+        z-index: 1;
+        opacity: 0;
+        cursor: pointer;
+        
+        
+    }
+
 }
 
-.theme-option input:checked + .cards,
-.theme-option input:focus-visible + .cards {
+
+.theme-option:hover .cards,
+.theme-option:focus-within .cards,
+.theme-option input:checked + .cards {
     outline: 2px solid var(--brand-light);
-    outline-offset: 2px;
 }
 
-.text-card {
-    display: block;
-    margin-top: .2rem;
-}
