@@ -1,7 +1,8 @@
 .color-options {
     flex-wrap: wrap;
     display: flex;
-    gap: .75rem;    
+    gap: .75rem;
+    margin-bottom: 1.75rem;    
 }
 
 .color-option {
