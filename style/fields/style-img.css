@@ -4,6 +4,7 @@
     gap: 1rem;
 
     margin-top: 1.75rem;
+    align-items: center;
 }
 
 .style-control {
@@ -98,27 +99,63 @@
 
 .img {
     display: flex;
-    box-sizing: border-box;
-
+    align-items: center;   
     gap: .75rem;
 
-    white-space: nowrap;
-   
+    box-sizing: border-box;
 
-    align-items: center;    
+    white-space: nowrap;
     
-    & input[type="file"]::file-selector-button {
-    padding: .75rem 1rem;
-    border: 0;
-    border-radius: .5rem;
-    background-color: var(--shape-button);
-    color: var(--text-heading);
-    cursor: pointer;
-    
+         
+
+    & input[type="file"] {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+
+        margin: -1px;
+        padding: 0;
+        
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
     }
 
-    & input {
+
+
+    & .file-button {
         display: flex;
-        box-sizing: border-box;
+        align-items: center;
+        gap: .5rem;
+
+        padding: .75rem;
+
+        width: fit-content;
+        
+
+        color: var(--text-heading);
+        font: var(--body-sm-bold);
+        border-radius: .5rem;
+        background-color: var(--shape-button);
+        cursor: pointer;
+    }
+
+
+    & .file-button:hover {
+        outline: 1px solid var(--brand-light);
+        background: var(--shape-hover);
+
+    }
+
+
+    & input[type="file"]:focus-visible + .file-button{
+        outline: 2px solid var(--brand-light);
+        outline-offset: 2px;
+    }
+
+    & .select-img {
+        color: var(--input-placeholder);
+        font: var(--body-md);
+        
     }
 }
