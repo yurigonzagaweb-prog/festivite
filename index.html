@@ -41,8 +41,9 @@
                 <h1>Crie seu convite</h1>
                 
                 <form method="post" enctype="multipart/form-data">
-                    <fieldset>
-                        
+                    
+                    <!--Sobre-o-evento-->
+                    <fieldset>                        
                         <legend class="title-section">
                              <img src="assets/icon/calendar.svg" alt="icon calendar">
                             <h2>
@@ -108,6 +109,7 @@
                         </div> 
                     </fieldset>
 
+                    <!--Personalização-->
                    <fieldset>         
                         <legend class="title-section">
                                 <img src="assets/icon/paintbrush-vertical.svg" alt="icon-brush">
@@ -311,16 +313,67 @@
                                         </label>
 
                                         <label for="img">
-                                            <span class="select-img">Selecione uma imagem</span>
+                                            <span class="select-img">Nenhum arquivo selecionado</span>
                                         </label>
-
                                     </div>
-
                                 </div>
-                            </div>
-
-                        
+                            </div>                        
                     </fieldset>
+
+                    <!--Dados-para-contato-->
+                    <fieldset>
+                        <legend class="title-section">
+                             <img src="assets/icon/contact.svg" alt="icon calendar">
+                            <h2>
+                                Dados para contato
+                            </h2>
+                        </legend>
+                        
+                        <div class="input-wrapper">
+                            <label class="label-title" for="name-for-contact">Nome</label>
+                            <input type="text" id="name-event" name="name-for-contact" placeholder="Nome" minlength="7" maxlength="30" required>
+                            <div class="error">
+                                <img src="assets/icon/circle-alert.svg" alt="cicle-error">
+                                <span class="text-error">Campo obrigatório</span>
+
+                            </div>
+                        </div>
+
+                        <div class="input-collumn">
+                            <div class="input-wrapper">
+                                <label class="label-title" for="email">E-mail</label>
+                                <input type="mail" id="email" name="email" placeholder="exemplo@email.com">
+                            </div>  
+                            <div class="input-wrapper">
+                                <label class="label-title" for="phone">Telefone</label>
+                                <input type="phone" id="phone" name="phone" placeholder="(99) 99999-9999 ">
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!--Checkbox-end-->
+                    <fieldset>
+                        <div class="check-one">
+                            <input type="checkbox" id="check-one" name="terms" required>
+                            <label for="check-one" class="check-label">Li e concordo com os<strong>Termos e Condições</strong>e com a <strong>Política de Privacidade</strong></label>          
+                        </div>    
+                            
+                        <div class="check-one">
+                            <input type="checkbox" id="check-two" name="email-updates">
+                            <label for="check-two" class="check-label">Aceito receber atualizações e promoções por e-mail</label>
+                         </div>  
+
+                         <div class="buttom-end">
+                            <button>
+                                <img src="assets/icon/ticket.svg" alt="icon-ticket">
+                                <span>Gerar convite</span>
+                            </button>
+                         </div>
+                        
+
+                    </fieldset>
+
+
                 </form>
                     
             </div>     
